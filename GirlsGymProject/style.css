@@ -1,0 +1,579 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+/* General Body and Typography */
+:root {
+    --primary-purple: #8A2BE2; /* A vibrant purple */
+    --secondary-purple: #9370DB; /* A softer purple */
+    --accent-purple: #BA55D3; /* A lighter, more playful purple */
+    --light-bg: #F8F8FF; /* Off-white for sections */
+    --dark-text: #4B0082; /* Deep purple for text */
+    --white-text: #FFFFFF;
+    --text-color-dark: #6a0dad; /* A slightly lighter dark purple for general text */
+}
+
+body {
+    font-family: 'Arial', sans-serif; /* Fallback for general text */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: var(--light-bg);
+    color: var(--text-color-dark);
+    font-size: 0.9em; /* Smaller base font */
+}
+
+h1, h2, h3 {
+    font-family: 'Pacifico', cursive; /* Girly font for headings */
+    color: var(--primary-purple);
+}
+
+/* Logo Styling */
+.nav-logo {
+    height: 50px; /* Larger logo */
+    vertical-align: middle;
+}
+
+.heading-girl-icon {
+    height: 1em; /* Adjust size relative to font-size of H1 */
+    vertical-align: middle; /* Align with text */
+    margin-right: 10px; /* Space between image and text */
+    /* Added styling for the new image beside the H1 */
+}
+
+/* Header and Navigation */
+header {
+    background: linear-gradient(to right, var(--primary-purple), var(--secondary-purple)); /* Soft gradient for a richer look */
+    color: var(--white-text);
+    padding: 15px 30px; /* Increased padding */
+    min-height: 70px; /* Taller header */
+    border-bottom: 3px solid var(--accent-purple); /* More defined border */
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15); /* More visible shadow */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    /* margin-left removed as flex handles spacing */
+}
+
+header nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    gap: 30px; /* Increased space between navigation items */
+}
+
+header a {
+    color: var(--white-text);
+    text-decoration: none;
+    font-size: 17px; /* Slightly larger font */
+    font-weight: 600; /* Bolder font weight */
+    transition: color 0.3s ease, transform 0.2s ease;
+    letter-spacing: 1px; /* More letter spacing */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2); /* Subtle text shadow */
+}
+
+header a:hover {
+    color: var(--light-bg); /* Lighter hover color */
+    transform: translateY(-3px); /* More pronounced lift on hover */
+}
+
+/* Hero Sections */
+#hero,
+#about-hero,
+#classes-hero,
+#contact-hero {
+    min-height: 450px; /* Increased height to accommodate the large image */
+    display: flex;
+    flex-direction: column; /* Stack content vertically */
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white-text);
+    background: linear-gradient(rgba(138, 43, 226, 0.6), rgba(147, 112, 219, 0.6)), url('https://via.placeholder.com/1500x450/BA55D3/FFFFFF?text=Girls+Gym') no-repeat center center/cover;
+    position: relative;
+    margin-bottom: 25px; /* Adjusted margin */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2); /* Slightly stronger shadow */
+}
+
+#hero .hero-content,
+#about-hero .hero-content,
+#classes-hero .hero-content,
+#contact-hero .hero-content { /* Added classes for consistent styling */
+    z-index: 1;
+    padding: 20px; /* Increased padding */
+    background: rgba(0, 0, 0, 0.15); /* Slightly darker overlay for text */
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15); /* Subtle shadow */
+    margin-bottom: 20px; /* Space between content and image */
+}
+
+#hero h1,
+#about-hero h1,
+#classes-hero h1,
+#contact-hero h1 {
+    font-size: 3.2em;
+    margin-bottom: 10px;
+    color: var(--white-text);
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3); /* Clearer text shadow */
+}
+
+#hero p,
+#about-hero p,
+#classes-hero p,
+#contact-hero p,
+.hero-contact-message { /* Added .hero-contact-message for contact page */
+    font-size: 1.2em; /* Slightly larger font */
+    margin-bottom: 15px;
+    color: var(--white-text);
+    max-width: 90%; /* Ensure it doesn't stretch too wide */
+}
+
+.hero-large-girl-image {
+    height: 180px;
+    width: auto;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    display: block;
+    z-index: 1;
+    border-radius: 20px; /* More rounded corners for the image */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25); /* Stronger, more prominent shadow */
+    border: 3px solid var(--accent-purple); /* Added an elegant border */
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    color: var(--white-text);
+    background: var(--accent-purple);
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 25px; /* More rounded */
+    transition: background 0.3s ease, transform 0.2s ease;
+    font-size: 0.85em;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Subtle shadow */
+}
+
+.btn:hover {
+    background: var(--secondary-purple);
+    transform: translateY(-2px); /* Reintroduced subtle lift */
+}
+
+/* Section Styling */
+section {
+    padding: 40px 0; /* Increased vertical padding for sections */
+    margin-bottom: 25px; /* Increased margin between sections */
+    background: var(--white-text);
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+section h2 {
+    font-size: 2.2em; /* Slightly larger heading */
+    margin-bottom: 20px; /* Increased margin below headings */
+    color: var(--primary-purple);
+}
+
+section p {
+    font-size: 0.95em; /* Slightly larger paragraph font */
+    line-height: 1.7; /* Increased line height for readability */
+    max-width: 750px; /* Adjusted max-width */
+    margin: 0 auto 20px auto; /* Increased margin below paragraphs */
+    color: var(--text-color-dark);
+}
+
+/* Home Page Specifics */
+#about-us-preview {
+    background: var(--light-bg);
+    border: 1px solid var(--accent-purple);
+    padding: 35px 0; /* Increased padding */
+}
+
+#featured-classes .class-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px; /* Increased gap */
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px; /* Increased padding */
+}
+
+#featured-classes .class-item {
+    background: var(--white-text);
+    padding: 20px; /* Increased padding */
+    border-radius: 10px; /* More rounded */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08); /* Softer shadow */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#featured-classes .class-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12); /* Slightly stronger hover shadow */
+}
+
+#featured-classes .class-item h3 {
+    font-size: 1.3em;
+    color: var(--secondary-purple);
+    margin-bottom: 10px; /* Increased margin */
+}
+
+#featured-classes .class-item p {
+    font-size: 0.85em;
+}
+
+/* About Page Specifics */
+#our-story, #our-mission, #our-values {
+    padding: 30px 20px; /* Increased padding */
+}
+
+#our-mission ul {
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    margin: 20px auto; /* Increased margin */
+    text-align: left;
+}
+
+#our-mission li {
+    background: var(--light-bg);
+    margin-bottom: 10px; /* Increased margin */
+    padding: 15px; /* Increased padding */
+    border-left: 4px solid var(--accent-purple);
+    font-size: 0.9em;
+    border-radius: 5px; /* More rounded */
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05); /* Subtle shadow */
+}
+
+#our-values .values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px; /* Increased gap */
+    max-width: 900px;
+    margin: 20px auto; /* Increased margin */
+}
+
+#our-values .value-item {
+    background: var(--white-text);
+    padding: 20px; /* Increased padding */
+    border-radius: 10px; /* More rounded */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08); /* Softer shadow */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#our-values .value-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12); /* Slightly stronger hover shadow */
+}
+
+#our-values .value-item h3 {
+    font-size: 1.3em;
+    color: var(--secondary-purple);
+    margin-bottom: 10px; /* Increased margin */
+}
+
+#our-values .value-item p {
+    font-size: 0.85em;
+}
+
+/* Classes Page Specifics */
+#class-offerings .class-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 25px; /* Increased gap */
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px; /* Increased padding */
+}
+
+#class-offerings .class-card {
+    background: var(--white-text);
+    border: 1px solid var(--secondary-purple);
+    border-radius: 12px; /* More rounded */
+    padding: 25px; /* Increased padding */
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08); /* Softer shadow */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#class-offerings .class-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12); /* Slightly stronger hover shadow */
+}
+
+#class-offerings .class-card h3 {
+    font-size: 1.5em;
+    color: var(--primary-purple);
+    margin-bottom: 15px; /* Increased margin */
+}
+
+#class-offerings .class-card p {
+    font-size: 0.95em;
+    line-height: 1.5;
+    margin-bottom: 15px; /* Increased margin */
+}
+
+#class-offerings .class-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+#class-offerings .class-card li {
+    padding: 5px 0; /* Increased padding */
+    border-bottom: 1px dashed var(--secondary-purple);
+    font-size: 0.9em;
+}
+
+#class-offerings .class-card li:last-child {
+    border-bottom: none;
+}
+
+/* Contact Page Specifics */
+#contact-info {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 30px auto; /* Increased margin */
+}
+
+#contact-info .contact-details p {
+    font-size: 0.95em;
+    margin-bottom: 10px; /* Increased margin */
+}
+
+#contact-form {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px; /* Increased padding */
+    background: var(--white-text);
+    border-radius: 12px; /* More rounded */
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1); /* Softer shadow */
+    text-align: left;
+    border: 1px solid var(--secondary-purple);
+}
+
+#contact-form .form-group {
+    margin-bottom: 20px; /* Increased margin */
+}
+
+#contact-form label {
+    display: block;
+    margin-bottom: 8px; /* Increased margin */
+    font-weight: bold;
+    color: var(--dark-text);
+    font-size: 0.9em;
+}
+
+#contact-form input[type="text"],
+#contact-form input[type="email"],
+#contact-form textarea {
+    width: 100%;
+    padding: 12px; /* Increased padding */
+    border: 1px solid var(--secondary-purple);
+    border-radius: 6px; /* More rounded */
+    font-size: 0.9em;
+    box-sizing: border-box;
+    background-color: var(--light-bg);
+    color: var(--dark-text);
+}
+
+#contact-form textarea {
+    resize: vertical;
+}
+
+#contact-form .btn {
+    display: block;
+    width: 100%;
+    padding: 15px; /* Increased padding */
+    font-size: 0.95em;
+    border: none;
+    cursor: pointer;
+    background: var(--primary-purple);
+    color: var(--white-text);
+    border-radius: 25px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Subtle shadow */
+}
+
+#contact-form .btn:hover {
+    background: var(--secondary-purple);
+    transform: translateY(-2px); /* Subtle lift */
+}
+
+/* Footer */
+footer {
+    background: var(--primary-purple);
+    color: var(--white-text);
+    text-align: center;
+    padding: 20px; /* Increased padding */
+    margin-top: 30px; /* Increased margin */
+    border-top: 2px solid var(--accent-purple);
+    box-shadow: 0 -1px 3px rgba(0,0,0,0.1); /* Subtle shadow */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        padding: 10px 15px; /* Adjusted padding */
+    }
+
+    .nav-logo {
+        height: 40px; /* Adjusted logo size */
+    }
+
+    header nav ul {
+        gap: 15px; /* Adjusted gap */
+    }
+
+    header a {
+        font-size: 15px; /* Adjusted font size */
+    }
+
+    section {
+        padding: 30px 0; /* Adjusted padding */
+        margin-bottom: 20px; /* Adjusted margin */
+    }
+
+    section h2 {
+        font-size: 2em; /* Adjusted font size */
+    }
+
+    section p {
+        font-size: 0.9em; /* Adjusted font size */
+        margin: 0 auto 15px auto; /* Adjusted margin */
+    }
+
+    #about-us-preview {
+        padding: 25px 0; /* Adjusted padding */
+    }
+
+    #featured-classes .class-grid,
+    #our-values .values-grid,
+    #class-offerings .class-list {
+        gap: 15px; /* Adjusted gap */
+        padding: 15px; /* Adjusted padding */
+    }
+
+    #featured-classes .class-item,
+    #our-values .value-item {
+        padding: 15px; /* Adjusted padding */
+    }
+
+    #our-mission li {
+        padding: 12px; /* Adjusted padding */
+    }
+
+    #class-offerings .class-card {
+        padding: 20px; /* Adjusted padding */
+    }
+
+    #contact-info {
+        margin: 0 auto 25px auto; /* Adjusted margin */
+    }
+
+    #contact-form {
+        padding: 25px; /* Adjusted padding */
+    }
+
+    #contact-form .form-group {
+        margin-bottom: 15px; /* Adjusted margin */
+    }
+
+    #contact-form input[type="text"],
+    #contact-form input[type="email"],
+    #contact-form textarea {
+        padding: 10px; /* Adjusted padding */
+    }
+
+    #contact-form .btn {
+        padding: 12px; /* Adjusted padding */
+    }
+
+    footer {
+        padding: 18px; /* Adjusted padding */
+        margin-top: 25px; /* Adjusted margin */
+    }
+
+    #hero,
+    #about-hero,
+    #classes-hero,
+    #contact-hero {
+        min-height: 380px; /* Adjusted height for mobile */
+    }
+
+    #hero h1,
+    #about-hero h1,
+    #classes-hero h1,
+    #contact-hero h1 {
+        font-size: 2.5em;
+    }
+
+    #hero p,
+    #about-hero p,
+    #classes-hero p,
+    #contact-hero p,
+    .hero-contact-message {
+        font-size: 1.1em;
+    }
+
+    .hero-large-girl-image {
+        height: 150px; /* Adjusted size for mobile */
+    }
+}
+
+/* Custom Dialog Styling */
+.dialog-overlay {
+    display: none; /* Hidden by default - IMPORTANT */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.6); /* Dim background */
+    align-items: center;
+    justify-content: center;
+}
+
+.dialog-content {
+    background-color: var(--light-bg);
+    margin: auto;
+    padding: 30px;
+    border: 3px solid var(--primary-purple);
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    max-width: 400px;
+    width: 90%;
+    position: relative;
+}
+
+.dialog-message {
+    font-family: 'Pacifico', cursive;
+    font-size: 2em;
+    color: var(--dark-text);
+    margin-bottom: 25px;
+}
+
+.dialog-close-btn {
+    background-color: var(--accent-purple);
+    color: var(--white-text);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.dialog-close-btn:hover {
+    background-color: var(--primary-purple);
+    transform: translateY(-2px);
+}

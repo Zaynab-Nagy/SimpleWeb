@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Girls Gym - Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><img src="logo.png" alt="" class="nav-logo"></div>
+            <ul>
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="classes.html"><i class="fas fa-calendar-alt"></i> Classes</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contact-hero">
+            <h1>Contact Us 🎀</h1>
+            <p class="hero-contact-message"><b>We'd love to hear from you! Reach out with any questions or inquiries.</b> 🎀</p>
+            <img src="girl.JPG" alt="Sporty Cartoon Girl" class="hero-large-girl-image">
+        </section>
+
+        <section id="contact-info">
+            <h2>Get in Touch</h2>
+            <div class="contact-details">
+                <p><strong>Address:</strong> 123 Fitness Avenue, Gym City, GC 12345</p>
+                <p><strong>Phone:</strong> (123) 456-7890</p>
+                <p><strong>Email:</strong> info@girlsgym.com</p>
+                <p><strong>Hours:</strong> Mon-Fri: 6:00 AM - 9:00 PM, Sat: 8:00 AM - 5:00 PM, Sun: Closed</p>
+            </div>
+        </section>
+
+        <section id="contact-form">
+            <h2>Send Us a Message</h2>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Girls Gym. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Custom Thank You Dialog -->
+    <div id="custom-thank-you-dialog" class="dialog-overlay">
+        <div class="dialog-content">
+            <p class="dialog-message">Thank you, baby! 🎀</p>
+            <button class="dialog-close-btn">OK</button>
+        </div>
+    </div>
+</body>
+</html>
